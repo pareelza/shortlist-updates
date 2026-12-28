@@ -1,1 +1,1 @@
-{"code": 23, "name": "3.2", "notes": "Statuses with their own apps, times and look, search buttons, side menu tabs, battery card, swipe through live updates, a hands-on tour, and a security check", "sha256": "0128880c1faa33716629bbb9aeafaa2bae29c71492f3eae827bb304ffa4f2dc4"}
+{"code": 24, "name": "3.2.1", "notes": "Fixes the crash when dragging a slider", "sha256": "8fbe2369a0c534b8286628775f3d6cb117451595b0c53cc1b79d02475f0f1b2e"}
