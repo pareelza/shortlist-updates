@@ -1,1 +1,1 @@
-{"code": 32, "name": "3.7.2", "notes": "Shortlist Lite now says when there's a new version, and opens the download. Nothing else has changed.", "sha256": "5d72ea91d6d4254c532e2105eb7b66d3e6d2c52c7aa66f1d2167f5ba942b13c9"}
+{"code": 33, "name": "3.8", "notes": "Real switches in settings. Type a change and it opens straight in your Claude app. New users see two set-up lines instead of six. In Lite, a button to suggest something.", "sha256": "1c544de55cc54a3f7758e221757ca1d87a9c43d3b0aee3001739d12a6dff56d5"}
